@@ -6,6 +6,9 @@ import json
 
 client = ApiClient()
 
+#Testing 404 error
+
+
 products = extract_products.extract_Products(client)
 users = extract_users.extract_Users(client)
 categories = extract_categories.extract_Categories(client)
